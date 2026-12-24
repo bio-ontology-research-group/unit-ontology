@@ -1,5 +1,4 @@
 allow_equivalents: asserted-only
-catalog_file: catalog-v001.xml
 ci:
 - github_actions
   #components: null
@@ -45,9 +44,6 @@ import_group:
   disabled: false
     #exclude_iri_patterns: null
   export_obo: false
-  ids:
-  - pato
-  mirror_max_time_download: 200
   mirror_retry_download: 4
   module_type: slme
   module_type_slme: BOT
@@ -68,7 +64,6 @@ import_group:
     rebuild_if_source_changes: true
     robot_settings: null
     slme_individuals: include
-    use_base: false
     use_gzipped: false
   rebuild_if_source_changes: true
   release_imports: false
@@ -78,13 +73,11 @@ import_pattern_ontology: false
 license: https://creativecommons.org/licenses/by/4.0/
 namespaces:
   - http://purl.obolibrary.org/obo/UO_
-obo_format_options: ''
 owltools_memory: ''
 pattern_pipelines_group: null
 primary_release: full
 public_release: none
 public_release_assets: null
-reasoner: ELK
 release_artefacts:
 - full
 - base
@@ -94,32 +87,35 @@ release_use_reasoner: true
 remove_owl_nothing: false
 repo: unit-ontology
 robot_java_args: ''
-robot_report:
-  custom_profile: false
-  custom_sparql_checks:
-  - owldef-self-reference
-  - iri-range
-  - label-with-iri
-  - multiple-replaced_by
-  custom_sparql_exports:
-  - basic-report
-  - class-count-by-prefix
-  - edges
-  - xrefs
-  - obsoletes
-  - synonyms
-  ensure_owl2dl_profile: true
-  fail_on: null
-  release_reports: false
-  report_on:
-  - edit
-  sparql_test_on:
-  - edit
-  use_base_iris: true
-  use_labels: true
-    #robot_settings: null
-    #robot_version: null
-    #sssom_mappingset_group: null
+robot:
+  reasoner: ELK
+  obo_format_options: ''
+  report:
+    custom_profile: false
+    custom_sparql_checks:
+    - owldef-self-reference
+    - iri-range
+    - label-with-iri
+    - multiple-replaced_by
+    custom_sparql_exports:
+    - basic-report
+    - class-count-by-prefix
+    - edges
+    - xrefs
+    - obsoletes
+    - synonyms
+    ensure_owl2dl_profile: true
+    fail_on: null
+    release_reports: false
+    report_on:
+    - edit
+    sparql_test_on:
+    - edit
+    use_base_iris: true
+    use_labels: true
+      #robot_settings: null
+      #robot_version: null
+      #sssom_mappingset_group: null
 subset_group: null
 title: unit-ontology
   #travis_emails: null
@@ -133,5 +129,4 @@ use_external_date: false
 use_mappings: false
 use_templates: false
 workflows:
-- docs
 - qc
