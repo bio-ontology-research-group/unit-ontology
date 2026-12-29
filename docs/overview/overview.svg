@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1758 833" role="img" aria-labelledby="t d" font-family="Roboto, Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Units of Measurement Ontology (UO) architecture</title>
+<desc id="d">Units: concentration unit, dimensionless unit, volume unit, radiation unit, length unit, density unit, light unit, mass unit, information unit, time unit, prefix, area unit</desc>
+<defs><marker id="s" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#0c2946"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="11" markerHeight="11" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#b45f2a"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="46" y="66" font-size="34" font-weight="700" fill="#0c2946">Units of Measurement Ontology (UO)</text>
+<text x="46" y="98" font-size="17" fill="#4c5d69">Units for scientific data</text>
+<text x="46" y="126" font-size="14" fill="#008881" font-weight="700">573 classes · 2 properties</text>
+<rect x="24" y="176.0" width="1710.0" height="543.0" rx="16" fill="#e2f3f1"/><rect x="24" y="176.0" width="6" height="543.0" rx="3" fill="#008881"/>
+<text x="46.0" y="210.0" font-size="18" fill="#008881" font-weight="700">Units</text>
+<text x="46.0" y="233.0" font-size="13" fill="#4c5d69" font-weight="400">Grouped by what they</text>
+<text x="46.0" y="251.0" font-size="13" fill="#4c5d69" font-weight="400">measure</text>
+<path d="M1541.0 308.0L1541.0 334.5Q1541.0 343.5 1532.0 343.5L1367.0 343.5Q1358.0 343.5 1358.0 352.5L1358.0 546.0Q1358.0 555.0 1349.0 555.0L1210.0 555.0Q1201.0 555.0 1201.0 564.0L1201.0 587.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1541.0 308.0L1541.0 334.5Q1541.0 343.5 1532.0 343.5L1367.0 343.5Q1358.0 343.5 1358.0 352.5L1358.0 546.0Q1358.0 555.0 1349.0 555.0L1210.0 555.0Q1201.0 555.0 1201.0 564.0L1201.0 587.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 491.0L1175.0 514.0Q1175.0 523.0 1166.0 523.0L1138.0 523.0Q1129.0 523.0 1129.0 532.0L1129.0 587.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 491.0L1175.0 514.0Q1175.0 523.0 1166.0 523.0L1138.0 523.0Q1129.0 523.0 1129.0 532.0L1129.0 587.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1175.0 308.0L1175.0 334.5Q1175.0 343.5 1166.0 343.5L1001.0 343.5Q992.0 343.5 992.0 352.5L992.0 546.0Q992.0 555.0 1001.0 555.0L1156.0 555.0Q1165.0 555.0 1165.0 564.0L1165.0 587.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1175.0 308.0L1175.0 334.5Q1175.0 343.5 1166.0 343.5L1001.0 343.5Q992.0 343.5 992.0 352.5L992.0 546.0Q992.0 555.0 1001.0 555.0L1156.0 555.0Q1165.0 555.0 1165.0 564.0L1165.0 587.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<path d="M1541.0 491.0L1541.0 514.0Q1541.0 523.0 1532.0 523.0L1246.0 523.0Q1237.0 523.0 1237.0 532.0L1237.0 587.0" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="6"/>
+<path d="M1541.0 491.0L1541.0 514.0Q1541.0 523.0 1532.0 523.0L1246.0 523.0Q1237.0 523.0 1237.0 532.0L1237.0 587.0" fill="none" stroke-width="2" stroke="#b45f2a" stroke-dasharray="7 4" marker-end="url(#r)"/>
+<rect x="1407.0" y="332.5" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1449.5" y="348.0" font-size="13" fill="#8a4315" text-anchor="middle">has prefix</text>
+<rect x="1109.5" y="512.0" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1152.0" y="527.5" font-size="13" fill="#8a4315" text-anchor="middle">has prefix</text>
+<rect x="1041.0" y="332.5" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1083.5" y="348.0" font-size="13" fill="#8a4315" text-anchor="middle">has prefix</text>
+<rect x="1346.5" y="512.0" width="85.0" height="22" rx="11" fill="#fff" stroke="#e6cdb8"/>
+<text x="1389.0" y="527.5" font-size="13" fill="#8a4315" text-anchor="middle">has prefix</text>
+<rect x="1057.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Concentration unit</text>
+<text x="1281.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">60</text>
+<text x="1069.0" y="250.0" font-size="13.5" fill="#19242d" >unit of molality</text>
+<text x="1069.0" y="271.0" font-size="13.5" fill="#19242d" >unit of molarity</text>
+<text x="1069.0" y="292.0" font-size="13.5" fill="#19242d" >unit per volume unit</text>
+<rect x="325.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Dimensionless unit</text>
+<text x="549.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">53</text>
+<text x="337.0" y="250.0" font-size="13.5" fill="#19242d" >ratio unit</text>
+<text x="337.0" y="271.0" font-size="13.5" fill="#19242d" >count unit</text>
+<text x="337.0" y="292.0" font-size="13.5" fill="#19242d" >parts per notation unit</text>
+<rect x="691.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Volume unit</text>
+<text x="915.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">46</text>
+<text x="703.0" y="250.0" font-size="13.5" fill="#19242d" >liter based unit</text>
+<text x="703.0" y="271.0" font-size="13.5" fill="#19242d" >specific volume unit</text>
+<text x="703.0" y="292.0" font-size="13.5" fill="#19242d" >molar volume unit</text>
+<rect x="1423.0" y="196.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 206.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="219.0" font-size="15" fill="#fff" font-weight="700">Radiation unit</text>
+<text x="1647.0" y="219.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">43</text>
+<text x="1435.0" y="250.0" font-size="13.5" fill="#19242d" >absorbed dose unit</text>
+<text x="1435.0" y="271.0" font-size="13.5" fill="#19242d" >activity (of a radionuclide) unit</text>
+<text x="1435.0" y="292.0" font-size="13.5" fill="#19242d" >dose equivalent unit</text>
+<rect x="325.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Length unit</text>
+<text x="549.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">37</text>
+<text x="337.0" y="433.0" font-size="13.5" fill="#19242d" >meter based unit</text>
+<text x="337.0" y="454.0" font-size="13.5" fill="#19242d" >maritime length unit based unit</text>
+<text x="337.0" y="475.0" font-size="13.5" fill="#19242d" >foot based unit</text>
+<rect x="1057.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Density unit</text>
+<text x="1281.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
+<text x="1069.0" y="433.0" font-size="13.5" fill="#19242d" >mass density unit</text>
+<text x="1069.0" y="454.0" font-size="13.5" fill="#19242d" >area density unit</text>
+<text x="1069.0" y="475.0" font-size="13.5" fill="#19242d" >linear density unit</text>
+<rect x="691.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Light unit</text>
+<text x="915.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
+<text x="703.0" y="433.0" font-size="13.5" fill="#19242d" >irradiance unit</text>
+<text x="703.0" y="454.0" font-size="13.5" fill="#19242d" >relative light unit based unit</text>
+<text x="703.0" y="475.0" font-size="13.5" fill="#19242d" >illuminance unit</text>
+<rect x="1423.0" y="379.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 389.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="402.0" font-size="15" fill="#fff" font-weight="700">Mass unit</text>
+<text x="1647.0" y="402.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">33</text>
+<text x="1435.0" y="433.0" font-size="13.5" fill="#19242d" >gram based unit</text>
+<text x="1435.0" y="454.0" font-size="13.5" fill="#19242d" >molar mass unit</text>
+<text x="1435.0" y="475.0" font-size="13.5" fill="#19242d" >dalton based unit</text>
+<rect x="325.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M325.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="337.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Information unit</text>
+<text x="549.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">26</text>
+<text x="337.0" y="641.0" font-size="13.5" fill="#19242d" >image resolution unit</text>
+<text x="337.0" y="662.0" font-size="13.5" fill="#19242d" >byte based unit</text>
+<text x="337.0" y="683.0" font-size="13.5" fill="#19242d" >bit based unit</text>
+<rect x="691.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M691.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="703.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Time unit</text>
+<text x="915.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">23</text>
+<text x="703.0" y="641.0" font-size="13.5" fill="#19242d" >second based unit</text>
+<text x="703.0" y="662.0" font-size="13.5" fill="#19242d" >day based unit</text>
+<text x="703.0" y="683.0" font-size="13.5" fill="#19242d" >hour based unit</text>
+<rect x="1057.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1057.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1069.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Prefix</text>
+<text x="1281.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">21</text>
+<text x="1069.0" y="641.0" font-size="13.5" fill="#19242d" >milli</text>
+<text x="1069.0" y="662.0" font-size="13.5" fill="#19242d" >micro</text>
+<text x="1069.0" y="683.0" font-size="13.5" fill="#19242d" >nano</text>
+<rect x="1423.0" y="587.0" width="236" height="112" rx="10" fill="#fff" stroke="#008881" stroke-width="1.4"/><path d="M1423.0 597.0a10 10 0 0 1 10-10h216a10 10 0 0 1 10 10v24h-236z" fill="#008881"/>
+<text x="1435.0" y="610.0" font-size="15" fill="#fff" font-weight="700">Area unit</text>
+<text x="1647.0" y="610.0" font-size="13" fill="#fff" text-anchor="end" fill-opacity=".85">18</text>
+<text x="1435.0" y="641.0" font-size="13.5" fill="#19242d" >acre based unit</text>
+<text x="1435.0" y="662.0" font-size="13.5" fill="#19242d" >rood based unit</text>
+<text x="1435.0" y="683.0" font-size="13.5" fill="#19242d" >perch based unit</text>
+<text x="46.0" y="757.0" font-size="13" fill="#19242d" font-weight="700">How to read it</text>
+<path d="M156 753.0h44" stroke="#b45f2a" stroke-dasharray="7 4" stroke-width="2" marker-end="url(#r)"/>
+<text x="210.0" y="757.0" font-size="13" fill="#4c5d69" >strongest relations between modules</text>
+<text x="446.0" y="757.0" font-size="13" fill="#4c5d69" >Numbers count classes. Names are the main classes or attributes inside.</text>
+<path d="M24 777.0h1710.0" stroke="#dce3eb"/>
+<text x="46.0" y="805.0" font-size="13" fill="#4c5d69" >Source: UO 2026-10-12</text>
+</svg>
