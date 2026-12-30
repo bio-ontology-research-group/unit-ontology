@@ -10,6 +10,8 @@ Description: An ontology of units of measurements
 
 More information can be found at http://obofoundry.org/ontology/uo
 
+New here? The [overview](docs/overview/README.md) has a map of the main parts, a sample query and a graph you can browse.
+
 ## Versions
 
 ### Stable release versions
